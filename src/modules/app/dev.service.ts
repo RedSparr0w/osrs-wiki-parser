@@ -28,7 +28,7 @@ export class DevService {
 
   async testTheThing() {
     // await this.recipesExtractor.extractAllRecipes();
-    await this.extractWikiContent();
+    await this.dumpEverything();
   }
 
   async dumpEverything() {
